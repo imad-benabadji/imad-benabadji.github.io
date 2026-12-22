@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imed Benabadji, portfolio</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant en Master 2 informatique : dix projets data, web, optimisation et réseaux, parcours, compétences et contact. La page s'ouvre sur un puzzle calendrier coloré, résolu pour la date choisie, dont chaque pièce mène à un projet.">
+<meta name="description" content="Portfolio d'Imed Benabadji, étudiant en Master 2 IWOCS au Havre : projets data, web et optimisation. Disponible à partir du 22 février 2027.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14122b);--ink:light-dark(#1d1a3d,#f4f2ff);--soft:light-dark(#55516f,#b9b5d6);--line:light-dark(#dcdae6,#37335c);--hero:light-dark(#ffcb2e,#28206b);--link:light-dark(#2b3fd6,#ffcb2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2{font-weight:700;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(32px,5vw,46px)}h3{font-size:24px;line-height:1.2}
+.w{max-width:1200px;margin:auto;padding-inline:20px}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;background:#1d1a3d;color:#fff;text-decoration:none;font-weight:500}.b.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{background:var(--hero)}nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-block:12px}nav a{color:var(--ink);text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}nav a:first-child{font-weight:700;margin-right:auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:28px 56px}
+h1{font-size:clamp(36px,5.4vw,60px)}.top p{font-size:19px;margin-block:20px 28px;max-width:34em}.act{display:flex;flex-wrap:wrap;gap:12px}
+[data-theme=dark] .hero .b:not(.o){background:#ffcb2e;color:#1d1a3d}
+.puz{max-width:480px;width:100%;justify-self:center}.puz svg{display:block;width:100%;height:auto}.puz text{font:500 3.1px Rubik,sans-serif;text-anchor:middle;fill:#a5a0cf}.puz text.on{fill:#ffcb2e;font-weight:700;font-size:4px}
+.pc{cursor:pointer;animation:in .35s both;outline-offset:0}.pc:hover,.pc:focus-visible{filter:brightness(1.12)}.pc:focus-visible{outline:none}.pc:focus-visible rect{stroke:#fff;stroke-width:.7}@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:14px}.ctl input{font:16px Rubik,sans-serif;height:44px;padding:0 10px;border:2px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink)}
+#hint{min-height:3.1em;margin:10px 0 0;font-size:15px;line-height:1.5}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:12px}nav a:first-child{flex-basis:100%}}
+</style>
+<header class="hero"><div class="w">
+<nav aria-label="Navigation"><a href="#haut">Imed Benabadji</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
+<div class="top" id="haut"><div>
+<h1>Je fais parler les données et je construis les applications autour.</h1>
+<p>Étudiant en Master 2 IWOCS à l'Université Le Havre Normandie, je cherche un stage de fin d'études ou une alternance en data ou en développement, à partir du 22 février 2027, dans la France entière.</p>
+<div class="act"><a class="b" href="#projets">Voir mes projets</a><a class="b o" href="#contact">Me contacter</a></div>
+</div>
+<div class="puz"><svg id="board" viewBox="0 0 74 84" role="group" aria-label="Puzzle calendrier : chaque pièce mène à un projet"></svg>
+<div class="ctl"><label for="date">Date à laisser visible</label><input type="date" id="date"></div>
+<p id="hint" aria-live="polite"></p></div>
+</div></div></header>
+<main>
+<style>
+.sec{padding-block:72px}.sec>.w>p{max-width:60ch;margin-top:14px;color:var(--soft)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.fil button{font:500 16px Rubik,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:6px;background:none;color:var(--ink);cursor:pointer}.fil button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.p{display:grid;grid-template-columns:180px minmax(0,1fr) 250px;gap:36px;padding-block:36px;border-bottom:1px solid var(--line)}.p[hidden]{display:none}.p:target h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.em{aspect-ratio:1;display:grid;place-items:center;align-self:start;background:light-dark(#f1f0f7,#211d47);border-radius:6px}.em svg{width:74%;height:74%}
+.p p{margin-top:10px}.p ul{margin-top:12px;padding-left:20px;color:var(--soft)}.p li{margin-top:5px}
+.p dl{font-size:15px}.p dt{font-weight:500}.p dd{color:var(--soft);margin-bottom:12px}.k b{display:block;font-size:32px;line-height:1.1;color:var(--ink)}
+@media(max-width:900px){.p{grid-template-columns:90px minmax(0,1fr);gap:20px}.p dl{grid-column:2}}
+@media(max-width:560px){.p{grid-template-columns:minmax(0,1fr)}.em{width:90px}.p dl{grid-column:1}}
+</style>
+<section class="sec" id="projets"><div class="w"><h2>Dix pièces, dix projets</h2><p>Chaque projet porte la pièce du puzzle qui y mène. Ils viennent de mes deux masters, à Oran puis au Havre.</p>
+<div class="fil" id="fil" role="group" aria-label="Filtrer les projets"></div><div id="list"></div></div></section>
+<style>
+.sk{background:#2b3fd6;color:#fff}.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:36px}.g p{margin-top:10px;color:#e2e5ff}
+@media(max-width:900px){.g{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec sk" id="competences"><div class="w"><h2>Ce que j'utilise</h2><div class="g">
+<div><h3>Données</h3><p>Python, Pandas, Matplotlib, Plotly, scikit-learn, Jupyter, régression linéaire, R, Processing pour la visualisation</p></div>
+<div><h3>Web et bases</h3><p>TypeScript, JavaScript, Next.js, Prisma, Better Auth, Zod, Vitest, SQL, PostgreSQL, MongoDB, DuckDB</p></div>
+<div><h3>Optimisation</h3><p>Programmation linéaire avec PuLP, heuristiques, multistart, recuit simulé</p></div>
+<div><h3>Réseaux et objets connectés</h3><p>Cisco Packet Tracer, Wireshark, Contiki, Cooja, C</p></div>
+</div></div></section>
+<style>
+.c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:36px}.c h3{padding-bottom:12px;border-bottom:3px solid var(--ink)}.i{padding-block:18px;border-bottom:1px solid var(--line)}.i b{display:block;font-size:19px;font-weight:500}.i span{color:var(--soft);display:block}
+@media(max-width:760px){.c{grid-template-columns:minmax(0,1fr);gap:36px}}
+.ct{background:#ffcb2e;color:#1d1a3d;--ink:#1d1a3d}.ct .w>p{color:#1d1a3d;font-size:19px}.mail{display:inline-block;color:#1d1a3d;font-weight:700;font-size:clamp(20px,4.6vw,40px);margin-block:24px;overflow-wrap:anywhere}
+footer{padding-block:22px;font-size:15px;color:var(--soft)}
+</style>
+<section class="sec" id="parcours"><div class="w"><h2>Parcours</h2><div class="c">
+<div><h3>Formation</h3>
+<div class="i"><b>Master IWOCS</b><span>Université Le Havre Normandie, 2025 à 2027</span><span>Ingénierie du Web, des Objets Communicants et des Systèmes complexes. M1 validé, M2 en cours.</span></div>
+<div class="i"><b>Master SITW</b><span>Université Oran 1, 2023 à 2025</span><span>Dont analyse des données, réseaux nouvelle génération et cybersécurité.</span></div>
+<div class="i"><b>Licence informatique, SITW</b><span>Université Oran 1, 2020 à 2023</span><span>Dont POO, génie logiciel, IHM et algorithmique avancée.</span></div></div>
+<div><h3>Stages</h3>
+<div class="i"><b>Mobi Office</b><span>Janvier à juillet 2025</span><span>Informatique et data</span></div>
+<div class="i"><b>SISCOM</b><span>Juin à décembre 2023</span><span>Réseaux</span></div></div>
+</div></div></section>
+<section class="sec ct" id="contact"><div class="w"><h2>Un stage ou une alternance à proposer ?</h2><p>Je suis disponible à partir du 22 février 2027, partout en France.</p>
+<a class="mail" href="mailto:imadbenabadji2@yahoo.com">imadbenabadji2@yahoo.com</a><div class="act" id="liens"><button class="b" id="copy" style="border:0;font:500 17px Rubik,sans-serif;cursor:pointer">Copier l'adresse</button></div></div></section>
+</main><footer><div class="w">Imed Benabadji, 2026</div></footer>
+<script>{
+/* À COMPLÉTER : colle tes adresses entre les guillemets, le bouton apparaît tout seul. */
+const LIENS={GitHub:'https://github.com/imad-benabadji',LinkedIn:'','Télécharger mon CV':''};
+/* Pour chaque projet, tu peux ajouter code:'https://…' ou demo:'https://…' */
+const P=[
+{id:'co2',d:'Data',c:'#ff5a4f',s:['1111','1000'],t:'Soixante ans d\'émissions de CO2',r:'Analyse exploratoire des émissions mondiales de 1960 à 2019, des statistiques descriptives aux cartes du monde.',l:['Comparaison des États-Unis, de la Chine et de la Russie : la Chine passe en tête en 2005','Carte du monde animée, année par année','Régression linéaire sur les émissions de l\'Algérie (R² de 0,92)'],k:['13 953','lignes de données'],o:'Python, Pandas, Matplotlib, Seaborn, Plotly, scikit-learn, Jupyter',m:'Master SITW, en binôme'},
+{id:'annonces',d:'Web',c:'#2b3fd6',s:['111','110'],t:'Port d\'attache, annonces immobilières',r:'Application web en ligne pour publier et consulter des annonces, avec des droits différents pour les visiteurs, les utilisateurs, les agents et l\'administrateur. Voici ce que j\'ai pris en charge dans le binôme.',l:['Liste et détail des annonces en rendu serveur, avec pagination et filtre','Création, modification et suppression des annonces, avec contrôle des autorisations','Formulaire d\'envoi et gestion des photos, navigation adaptée au mobile','Validation de la configuration au démarrage avec Zod, documentation du projet'],k:['42','tests automatisés dans le projet'],code:'https://github.com/mohamedriadbeaizia/annonces-immobilieres',demo:'https://annonces-immobilieres-yxih.vercel.app/annonces',o:'TypeScript, Next.js 16, Prisma 7, PostgreSQL, Better Auth, Zod, Vitest, Docker',m:'Master 2 IWOCS, en binôme'},
+{id:'dvf',d:'Web',c:'#12b5a6',s:['111','010','010'],t:'FullStack Lab : les ventes immobilières en Normandie',r:'Visualisation des données publiques DVF, servies au navigateur par trois voies différentes. J\'étais chargé de les mesurer et de désigner la meilleure.',l:['Comparaison d\'une API, de PostgREST et de Parquet lu par DuckDB-WASM','Estimation du coût d\'ajout d\'une nouvelle question','Travail sur l\'accessibilité'],k:['3','voies comparées'],o:'Next.js, PostgREST, Parquet, DuckDB-WASM',m:'Master 2 IWOCS, équipe de 4'},
+{id:'laverie',d:'Optimisation',c:'#ff8fc7',s:['101','111'],t:'Planifier une laverie',r:'Problème d\'ordonnancement résolu de trois façons, pour confronter la méthode exacte aux méthodes approchées.',l:['Modèle en programmation linéaire en nombres entiers','Heuristique, puis version multistart','Validation des 12 fichiers de solution'],k:['4 × 3','instances et méthodes'],o:'Python, PuLP',m:'Projet universitaire'},
+{id:'puzzle',d:'Optimisation',c:'#ffffff',s:['100','100','111'],t:'Puzzle calendrier par recuit simulé',r:'Placer dix pièces sur un calendrier pour ne laisser visible que la date choisie : c\'est le puzzle en haut de cette page.',l:['Recuit simulé qui agit directement sur la position des pièces','Fonction de coût fondée sur des pénalités','Redémarrages quand la recherche stagne'],k:['47','cases à couvrir'],o:'Processing, Python',m:'Projet universitaire'},
+{id:'twitter',d:'Data',c:'#8f7bff',s:['110','010','011'],t:'Polarisation sur Twitter',r:'Analyse d\'un réseau d\'échanges sur Twitter pour étudier la polarisation des comptes.',l:[],o:'Python',m:'Projet universitaire'},
+{id:'treemap',d:'Data',c:'#ff9d2e',s:['1110','0011'],t:'Un disque dur en treemap',r:'Visualisation interactive d\'un système de fichiers : chaque dossier occupe une surface proportionnelle à sa taille.',l:['Parcours de l\'arborescence et construction du treemap','Repérage des dossiers node_modules, qui bloquaient le parcours'],o:'Processing (Java), bibliothèque treemap',m:'Cours de visualisation de données'},
+{id:'capteurs',d:'Réseaux',c:'#6fd3ff',s:['1111'],t:'Réseau de capteurs sans fil',r:'Un émetteur diffuse un changement de couleur toutes les 20 secondes ; les relais le propagent de proche en proche.',l:['Identifiant de message pour ignorer les doublons','Consommation d\'énergie suivie avec PowerTrace'],k:['1 + 5','émetteur et relais simulés'],o:'C, Contiki 2.7, Rime, Cooja',m:'Master 2 IWOCS, Internet des objets'},
+{id:'regression',d:'Data',c:'#c8e35a',s:['100','111'],t:'Régression linéaire pas à pas',r:'Descente de gradient programmée à partir de l\'écriture matricielle, en une puis plusieurs variables.',l:['Taille de 50 enfants en fonction de leur âge','47 logements de Portland, selon la surface et le nombre de pièces','Recherche du meilleur pas d\'apprentissage entre 0,001 et 10'],o:'Python, StandardScaler',m:'Master 2 IWOCS'},
+{id:'mongodb',d:'Réseaux',c:'#b05cff',s:['110','011'],t:'Choisir une clé de partitionnement MongoDB',r:'Montage d\'un cluster partitionné réparti sur plusieurs ordinateurs, pour étudier le choix de la clé.',l:[],o:'MongoDB',m:'Master 2 IWOCS, en groupe. En cours.'}];
+const $=i=>document.getElementById(i);
+/*SOLVER*/
+const M=['Jan','Fév','Mar','Avr','Mai','Juin','Juil','Août','Sep','Oct','Nov','Déc'],J=['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'];
+const cells={};M.forEach((x,i)=>cells[(i/6|0)*7+i%6]=x);for(let i=0;i<31;i++)cells[14+i]=String(i+1);J.forEach((x,i)=>cells[i<4?45+i:49+i]=x);
+const orient=s=>{let a=[];s.forEach((r,y)=>[...r].forEach((v,x)=>v>0&&a.push([y,x])));const o={};for(let f=0;f<2;f++){for(let q=0;q<4;q++){a=a.map(([y,x])=>[x,-y]);const b=[...a].sort((m,n)=>m[0]-n[0]||m[1]-n[1]),[u,v]=b[0],c=b.map(([y,x])=>[y-u,x-v]);o[c.join('|')]=c}a=a.map(([y,x])=>[y,-x])}return Object.values(o)};
+const O=P.map(p=>orient(p.s));
+function solve(free){const g=Array(56).fill(-2);for(const k in cells)g[k]=-1;free.forEach(k=>g[k]=-2);const used=[];
+ const ok=()=>{const v=new Set;for(let i=0;i<56;i++)if(g[i]===-1&&!v.has(i)){let n=0;const q=[i];v.add(i);while(q.length){const k=q.pop(),x=k%7;n++;for(const z of[x?k-1:-1,x<6?k+1:-1,k-7,k+7])if(g[z]===-1&&!v.has(z)){v.add(z);q.push(z)}}if(n<4)return false}return true};
+ const go=()=>{const s=g.indexOf(-1);if(s<0)return true;const sy=s/7|0,sx=s%7;
+ for(let p=0;p<10;p++)if(!used[p])for(const o of O[p]){const t=[];for(const[y,x]of o){const X=sx+x,k=(sy+y)*7+X;if(X<0||X>6||g[k]!==-1)break;t.push(k)}if(t.length<o.length)continue;
+ t.forEach(k=>g[k]=p);used[p]=1;if(ok()&&go())return true;used[p]=0;t.forEach(k=>g[k]=-1)}return false};
+ return go()?g:null}
+const freeOf=(d,m,w)=>[(m/6|0)*7+m%6,13+d,w<4?45+w:49+w];
+/*END*/
+const shape=(set,c,f=10,ox=0,oy=0)=>set.map(([y,x])=>{const h=(a,b)=>set.some(q=>q[0]===a&&q[1]===b),R=h(y,x+1),B=h(y+1,x),D=R&&B&&h(y+1,x+1);const r=(w,e)=>`<rect x="${ox+x*f+.5}" y="${oy+y*f+.5}" width="${w}" height="${e}" rx=".9" fill="${c}"/>`;return r(f-1,f-1)+(R?r(2*f-1,f-1):'')+(B?r(f-1,2*f-1):'')+(D?r(2*f-1,2*f-1):'')}).join('');
+const BASE='Touchez une pièce pour ouvrir le projet correspondant.';
+function draw(){const v=$('date').value;if(!v)return;const[Y,m,d]=v.split('-').map(Number),w=(new Date(Y,m-1,d).getDay()+6)%7,F=freeOf(d,m-1,w),g=solve(F);
+ let h='<path d="M2 0H62a2 2 0 0 1 2 2V20H72a2 2 0 0 1 2 2V82a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2V74H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Z" fill="#1d1a3d"/>';
+ for(const k in cells)if(!g||F.includes(+k))h+=`<text class="${F.includes(+k)?'on':''}" x="${k%7*10+7}" y="${(k/7|0)*10+8.4}">${cells[k]}</text>`;
+ if(g)P.forEach((p,i)=>{const s=[];g.forEach((q,k)=>q===i&&s.push([k/7|0,k%7]));h+=`<a class="pc" href="#${p.id}" data-i="${i}" aria-label="${p.t}" style="animation-delay:${i*60}ms">${shape(s,p.c,10,2,2)}</a>`});
+ $('board').innerHTML=h;$('hint').textContent=g?BASE:'Aucune solution pour cette date.'}
+const n=new Date,z=x=>String(x).padStart(2,'0');$('date').value=`${n.getFullYear()}-${z(n.getMonth()+1)}-${z(n.getDate())}`;$('date').onchange=draw;draw();
+for(const e of['pointerover','focusin'])$('board').addEventListener(e,x=>{const a=x.target.closest('.pc');$('hint').textContent=a?P[a.dataset.i].t:BASE});
+$('board').addEventListener('pointerleave',()=>$('hint').textContent=BASE);$('board').addEventListener('click',e=>e.target.closest('.pc')&&show('Tous'));
+$('list').innerHTML=P.map(p=>{const s=[];p.s.forEach((r,y)=>[...r].forEach((v,x)=>v>0&&s.push([y,x])));const W=p.s[0].length*10,H=p.s.length*10,S=40;
+ return`<article class="p" id="${p.id}" data-d="${p.d}"><div class="em" ${p.c==='#ffffff'?'style="background:#1d1a3d"':''}><svg viewBox="0 0 ${S} ${S}" aria-hidden="true">${shape(s,p.c,10,(S-W)/2,(S-H)/2)}</svg></div><div><h3>${p.t}</h3><p>${p.r}</p>${p.l.length?`<ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${p.code||p.demo?`<div class="act" style="margin-top:18px">${p.demo?`<a class="b o" href="${p.demo}">Ouvrir la démo</a>`:''}${p.code?`<a class="b o" href="${p.code}">Voir le code</a>`:''}</div>`:''}</div><dl>${p.k?`<dd class="k"><b>${p.k[0]}</b>${p.k[1]}</dd>`:''}<dt>Outils</dt><dd>${p.o}</dd><dt>Cadre</dt><dd>${p.m}</dd></dl></article>`}).join('');
+const D=['Tous',...new Set(P.map(p=>p.d))];$('fil').innerHTML=D.map(x=>`<button data-f="${x}">${x==='Réseaux'?'Réseaux et systèmes':x}</button>`).join('');
+function show(f){document.querySelectorAll('#fil button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));document.querySelectorAll('.p').forEach(a=>a.hidden=f!=='Tous'&&a.dataset.d!==f)}
+$('fil').onclick=e=>e.target.dataset.f&&show(e.target.dataset.f);show('Tous');
+for(const k in LIENS)if(LIENS[k])$('liens').insertAdjacentHTML('beforeend',`<a class="b o" href="${LIENS[k]}">${k}</a>`);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('imadbenabadji2@yahoo.com');$('copy').textContent='Adresse copiée'}catch{$('copy').textContent='Copie refusée, sélectionnez l\'adresse'}};
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}</script></body></html>
